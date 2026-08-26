@@ -24,4 +24,4 @@ Git · Jest · Sentry · Figma · npm
 ---
 
 
-[Portfolio](https://mericlomlu.com) · [LinkedIn](https://www.linkedin.com/in/mericlomlu)
+[Portfolio](https://mericlomlu.com) · [LinkedIn](https://www.linkedin.com/in/mericlomlu) · [Resume](https://www.mericlomlu.com/assets/meric_lomlu_cv_public.pdf)
