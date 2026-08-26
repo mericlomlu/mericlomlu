@@ -1,47 +1,27 @@
-<div align="center">
+# Meriç Lomlu
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=fe7a11&center=true&vCenter=true&width=500&lines=Meri%C3%A7+Lomlu;Frontend+Developer;Building+towards+Fullstack" alt="typing" />
+Software Engineer, focused on frontend.
 
-<br/>
+Four years of production experience building web and mobile applications with React, Next.js and TypeScript, mainly in banking and insurance.
 
-Four years building web & mobile apps with Next.js, React and TypeScript <br/>
-banking and insurance. Expanding into fullstack with Java & Spring Boot.
+I enjoy working through the less obvious parts of frontend development, understanding existing systems, solving problems and building things that remain understandable after the feature is shipped.
 
-<br/>
-
----
-
-**Currently learning** — Java · Spring Boot  
-**Open to** — Frontend or Fullstack roles
+There is always something new to learn.
 
 ---
 
-<p>
-  <sub>Languages</sub><br/>
-  TypeScript · JavaScript · HTML5 · CSS3 · SCSS
-</p>
+### Working with
 
-<p>
-  <sub>Frameworks</sub><br/>
-  Next.js · React · React Native · Node.js
-</p>
+**Languages**  
+TypeScript · JavaScript · HTML5 · CSS3 · SCSS
 
-<p>
-  <sub>Tooling</sub><br/>
-  Git · Jest · Sentry · Figma · npm
-</p>
+**Frontend**  
+React · Next.js · React Native
+
+**Tooling**  
+Git · Jest · Sentry · Figma · npm
 
 ---
 
-**Certifications**
 
-[![Agent Skills](https://img.shields.io/badge/Anthropic-Agent%20Skills-000000?style=flat-square)](https://verify.skilljar.com/c/v7u4py7j87io)
-[![Claude API](https://img.shields.io/badge/Anthropic-Claude%20API-000000?style=flat-square)](https://verify.skilljar.com/c/iyb9hshv3vsm)
-[![MCP](https://img.shields.io/badge/Anthropic-MCP-000000?style=flat-square)](https://verify.skilljar.com/c/9zusd76aeeqa)
-[![Claude Code](https://img.shields.io/badge/Anthropic-Claude%20Code-000000?style=flat-square)](https://verify.skilljar.com/c/3pgzfvyjg7ab)
-
----
-
-[mericlomlu.com](https://mericlomlu.com) · [LinkedIn](https://linkedin.com/in/mericlomlu) · [Resume](https://www.mericlomlu.com/assets/meric_lomlu_cv_public.pdf)
-
-</div>
+[Portfolio](https://mericlomlu.com) · [LinkedIn](https://www.linkedin.com/in/mericlomlu)
